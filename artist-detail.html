@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artist Profile - Atif Aslam">
+    <title>Artist Details - MusicWorld</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-soundwave"></i> MusicWorld</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="artists.html">Artists</a></li>
+                    <li class="nav-item"><a class="nav-link" href="albums.html">Albums</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="guest-only">
+                    <a href="login.html" class="btn btn-sm btn-outline-light me-2">Login</a>
+                </div>
+                <div class="user-only" style="display: none;">
+                    <button onclick="logoutUser()" class="btn btn-sm btn-danger">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Artist Hero -->
+    <header id="artist-hero-bg" class="position-relative d-flex align-items-end"
+        style="height: 60vh; background: linear-gradient(to bottom, rgba(0,0,0,0.3), #121212), url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Atif_Aslam_posing.jpg/1280px-Atif_Aslam_posing.jpg') no-repeat center center; background-size: cover;">
+        <div class="container pb-5">
+            <span id="artist-genre" class="badge bg-primary fs-6 mb-2">Pop / Rock</span>
+            <h1 id="artist-name" class="display-1 fw-bold text-highlight"
+                style="color: #1db954 !important; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Atif Aslam</h1>
+            <p class="lead text-white-50">
+                <span id="artist-tagline">The Voice of Sentiment</span> •
+                <img id="artist-flag" src="https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg"
+                    width="20" alt="Country">
+                <span id="artist-country">Pakistan</span>
+            </p>
+        </div>
+    </header>
+
+    <div class="container py-5">
+        <div class="row">
+            <!-- Left: Bio & Stats -->
+            <div class="col-lg-8">
+                <section class="mb-5">
+                    <h2 class="fw-bold mb-3">Biography</h2>
+                    <p id="artist-bio" class="text-muted">
+                        Atif Aslam is a Pakistani playback singer, songwriter, composer, and actor. He has recorded
+                        numerous chart-topping songs in both Pakistan and India and is known for his vocal belting
+                        technique. He was awarded the Tamgha-e-Imtiaz in 2008, the fourth-highest decoration given to
+                        civilians in Pakistan. He has also received a Dubai Walk of Fame star due to his popularity in
+                        Pakistan and India and across the world.
+                    </p>
+                </section>
+
+                <section class="mb-5">
+                    <h2 class="fw-bold mb-3">Achievements & Awards</h2>
+                    <ul class="list-group list-group-flush bg-transparent">
+                        <li class="list-group-item bg-transparent text-white border-secondary"><i
+                                class="bi bi-trophy-fill text-warning me-2"></i> Tamgha-e-Imtiaz (2008) - Government of
+                            Pakistan</li>
+                        <li class="list-group-item bg-transparent text-white border-secondary"><i
+                                class="bi bi-trophy-fill text-warning me-2"></i> Lux Style Awards - Multiple Wins for
+                            Best Playback Singer</li>
+                        <li class="list-group-item bg-transparent text-white border-secondary"><i
+                                class="bi bi-star-fill text-warning me-2"></i> Star on Dubai Walk of Fame (2019)</li>
+                    </ul>
+                </section>
+
+                <section class="mb-5">
+                    <h2 class="fw-bold mb-3">Popular Songs</h2>
+                    <div class="card bg-dark border-secondary mb-3">
+                        <div class="card-body d-flex align-items-center justify-content-between">
+                            <div class="d-flex align-items-center">
+                                <span class="text-muted me-3">01</span>
+                                <div>
+                                    <h6 class="mb-0 text-white">Tajdar-e-Haram</h6>
+                                    <small class="text-muted">Coke Studio Season 8</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-sm btn-outline-primary rounded-circle"><i
+                                    class="bi bi-play-fill"></i></button>
+                        </div>
+                    </div>
+                    <div class="card bg-dark border-secondary mb-3">
+                        <div class="card-body d-flex align-items-center justify-content-between">
+                            <div class="d-flex align-items-center">
+                                <span class="text-muted me-3">02</span>
+                                <div>
+                                    <h6 class="mb-0 text-white">Dil Diyan Gallan</h6>
+                                    <small class="text-muted">Tiger Zinda Hai</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-sm btn-outline-primary rounded-circle"><i
+                                    class="bi bi-play-fill"></i></button>
+                        </div>
+                    </div>
+                    <!-- Embed -->
+                    <div class="mt-4">
+                        <iframe style="border-radius:12px"
+                            src="https://open.spotify.com/embed/artist/2oSONDo5DC31hWopG8QaJH?utm_source=generator&theme=0"
+                            width="100%" height="352" frameBorder="0" allowfullscreen=""
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy"></iframe>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right: Albums -->
+            <div class="col-lg-4">
+                <div class="card bg-dark border-secondary p-3">
+                    <h4 class="fw-bold mb-3 text-white">Discography</h4>
+
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/ad/Jal_Pari_Atif_Aslam.jpg"
+                            class="rounded me-3" width="60" height="60" alt="Jal Pari">
+                        <div>
+                            <h6 class="mb-1 text-white">Jal Pari</h6>
+                            <small class="text-muted">2004 • Debut Album</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/2/2f/Doorie.jpg" class="rounded me-3"
+                            width="60" height="60" alt="Doorie">
+                        <div>
+                            <h6 class="mb-1 text-white">Doorie</h6>
+                            <small class="text-muted">2006 • Pop</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/1/18/Meri_Kahani_%28album%29.jpg"
+                            class="rounded me-3" width="60" height="60" alt="Meri Kahani">
+                        <div>
+                            <h6 class="mb-1 text-white">Meri Kahani</h6>
+                            <small class="text-muted">2008 • Pop / Rock</small>
+                        </div>
+                    </div>
+
+                    <div class="mt-3">
+                        <a href="albums.html" class="btn btn-outline-light w-100 btn-sm">View All Albums</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 border-top border-secondary">
+        <p class="text-muted mb-0">&copy; 2026 MusicWorld.com. Educational Use Only.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

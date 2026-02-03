@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Album Reviews - MusicWorld">
+    <title>Reviews - MusicWorld</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-soundwave"></i> MusicWorld</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artists.html">Artists</a></li>
+                    <li class="nav-item"><a class="nav-link" href="albums.html">Albums</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="reviews.html">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="guest-only">
+                    <a href="login.html" class="btn btn-sm btn-outline-light me-2">Login</a>
+                </div>
+                <div class="user-only" style="display: none;">
+                    <button onclick="logoutUser()" class="btn btn-sm btn-danger">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="py-5 mt-5 text-center">
+        <div class="container pt-4">
+            <h1 class="display-3 fw-bold">Album <span class="text-gradient">Reviews</span></h1>
+            <p class="lead text-muted">See what the community is saying about the latest hits.</p>
+        </div>
+    </header>
+
+    <div class="container py-4">
+        <div class="row">
+            <!-- Review Form -->
+            <div class="col-lg-4 order-lg-2 mb-5">
+                <div class="card border-0 p-4 sticky-top"
+                    style="top: 100px; background: #1e1e1e; border: 1px solid var(--mw-accent-purple);">
+                    <h4 class="mb-4">Write a Review</h4>
+                    <form onsubmit="event.preventDefault(); alert('Review submitted successfully! (Demo Only)');">
+                        <div class="mb-3">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Select Album</label>
+                            <select class="form-select bg-dark text-white border-secondary">
+                                <option>Atif Aslam - Doorie</option>
+                                <option>Justin Bieber - Purpose</option>
+                                <option>Taylor Swift - 1989</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Rating</label>
+                            <div class="text-warning fs-5">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill text-secondary"></i>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Review</label>
+                            <textarea class="form-control" rows="4" placeholder="Share your thoughts..."
+                                required></textarea>
+                        </div>
+
+                        <div class="guest-only mb-3">
+                            <div class="alert alert-warning small">
+                                <i class="bi bi-exclamation-triangle"></i> You must be <a href="login.html">logged
+                                    in</a> to submit a review.
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 user-only" style="display: none;">Submit
+                            Review</button>
+                        <button type="button" class="btn btn-primary w-100 guest-only" disabled>Login to Submit</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Reviews List -->
+            <div class="col-lg-8 order-lg-1">
+
+                <!-- Review 1 -->
+                <div class="card mb-4 bg-dark-subtle border-0">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between">
+                            <h5 class="fw-bold text-white">Must listen masterpiece!</h5>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                        <p class="small text-muted mb-2">Review for <strong class="text-accent">Doorie</strong> by <span
+                                class="text-white">Sarah K.</span></p>
+                        <p class="card-text text-light">
+                            "This album brings back so many memories. Every track is a gem, especially the title track.
+                            Atif's voice is just magical."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="card mb-4 bg-dark-subtle border-0">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between">
+                            <h5 class="fw-bold text-white">Classic T-Swift</h5>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-half"></i>
+                            </div>
+                        </div>
+                        <p class="small text-muted mb-2">Review for <strong class="text-accent">1989 (TV)</strong> by
+                            <span class="text-white">John D.</span></p>
+                        <p class="card-text text-light">
+                            "The production quality is insane. It's clean, punchy, and emotional. A definitive pop
+                            album."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="card mb-4 bg-dark-subtle border-0">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between">
+                            <h5 class="fw-bold text-white">Solid production</h5>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star text-secondary"></i>
+                            </div>
+                        </div>
+                        <p class="small text-muted mb-2">Review for <strong class="text-accent">Purpose</strong> by
+                            <span class="text-white">Mike R.</span></p>
+                        <p class="card-text text-light">
+                            "Justin really grew up with this one. 'Sorry' is an absolute banger."
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 border-top border-secondary mt-5">
+        <p class="text-muted mb-0">&copy; 2026 MusicWorld.com. Educational Use Only.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

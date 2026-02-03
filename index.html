@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MusicWorld.com - Feel the Music. Discover the Artists.">
+    <title>MusicWorld - Home</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Icons (Bootstrap Icons) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-soundwave"></i> MusicWorld
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artists.html">Artists</a></li>
+                    <li class="nav-item"><a class="nav-link" href="albums.html">Albums</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Search -->
+                <form class="d-flex me-3" id="searchForm">
+                    <input class="form-control me-2" type="search" id="searchInput" placeholder="Search Artists/Albums"
+                        aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+                </form>
+
+                <!-- Auth Buttons -->
+                <div class="guest-only">
+                    <a href="login.html" class="btn btn-sm btn-outline-light me-2">Login</a>
+                    <a href="register.html" class="btn btn-sm btn-primary">Register</a>
+                </div>
+                <div class="user-only" style="display: none;">
+                    <span class="text-white me-2">Hi, User!</span>
+                    <button onclick="logoutUser()" class="btn btn-sm btn-danger">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="d-flex align-items-center"
+        style="min-height: 100vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center; background-size: cover;">
+        <div class="container text-center">
+            <h1 class="display-1 fw-bold text-white mb-4 animate-fade-in">
+                Feel the <span class="text-gradient">Music</span>.<br>
+                Discover the <span class="text-gradient">Artists</span>.
+            </h1>
+            <p class="lead text-white-50 mb-5">
+                Your ultimate destination for International and Pakistani music.
+                Stream, review, and connect with the rhythm of the world.
+            </p>
+            <a href="artists.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill">Explore Now</a>
+        </div>
+    </header>
+
+    <!-- Featured Categories Section -->
+    <section class="py-5" id="categories">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold"><i class="bi bi-music-note-beamed text-accent"></i> Featured <span
+                    class="text-gradient">Categories</span></h2>
+            <div class="row g-4">
+                <!-- Rock -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <i class="bi bi-lightning-charge-fill display-4 text-accent mb-3"></i>
+                            <h4 class="card-title fw-bold">Rock Music</h4>
+                            <p class="card-text">Electrifying riffs and powerful beats. Experience the energy of
+                                legends.</p>
+                            <a href="categories.html#rock"
+                                class="btn btn-sm btn-outline-light mt-2 rounded-pill">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pop -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <i class="bi bi-star-fill display-4 text-accent mb-3"></i>
+                            <h4 class="card-title fw-bold">Pop Music</h4>
+                            <p class="card-text">Catchy melodies and chart-topping hits that make the world dance.</p>
+                            <a href="categories.html#pop"
+                                class="btn btn-sm btn-outline-light mt-2 rounded-pill">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Jazz -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <i class="bi bi-music-note-list display-4 text-accent mb-3"></i>
+                            <h4 class="card-title fw-bold">Jazz Music</h4>
+                            <p class="card-text">Soulful smooth rhythms and improvisation. Relax and unwind.</p>
+                            <a href="categories.html#jazz"
+                                class="btn btn-sm btn-outline-light mt-2 rounded-pill">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Classical -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <i class="bi bi-vinyl-fill display-4 text-accent mb-3"></i>
+                            <h4 class="card-title fw-bold">Classical</h4>
+                            <p class="card-text">Timeless orchestral masterpieces connecting innovation with tradition.
+                            </p>
+                            <a href="categories.html#classical"
+                                class="btn btn-sm btn-outline-light mt-2 rounded-pill">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Artists Section -->
+    <section class="py-5 bg-dark-subtle" style="background-color: #0f0f0f;">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold"><i class="bi bi-mic-fill text-accent"></i> Trending <span
+                    class="text-gradient">Artists</span></h2>
+
+            <div id="artistCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4 mb-3">
+                                <div class="card text-white border-0 bg-transparent">
+                                    <div class="position-relative overflow-hidden rounded-4">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Atif_Aslam_posing.jpg/800px-Atif_Aslam_posing.jpg"
+                                            class="card-img-top" alt="Atif Aslam"
+                                            style="height: 350px; object-fit: cover;">
+                                        <div class="position-absolute bottom-0 start-0 w-100 p-3"
+                                            style="background: linear-gradient(to top, black, transparent);">
+                                            <h5 class="fw-bold mb-0">Atif Aslam</h5>
+                                            <small class="text-accent">Pop / Rock</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3 d-none d-md-block">
+                                <div class="card text-white border-0 bg-transparent">
+                                    <div class="position-relative overflow-hidden rounded-4">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/800px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png"
+                                            class="card-img-top" alt="Taylor Swift"
+                                            style="height: 350px; object-fit: cover;">
+                                        <div class="position-absolute bottom-0 start-0 w-100 p-3"
+                                            style="background: linear-gradient(to top, black, transparent);">
+                                            <h5 class="fw-bold mb-0">Taylor Swift</h5>
+                                            <small class="text-accent">Pop</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3 d-none d-md-block">
+                                <div class="card text-white border-0 bg-transparent">
+                                    <div class="position-relative overflow-hidden rounded-4">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Alan_Walker_in_2018.png/800px-Alan_Walker_in_2018.png"
+                                            class="card-img-top" alt="Alan Walker"
+                                            style="height: 350px; object-fit: cover;">
+                                        <div class="position-absolute bottom-0 start-0 w-100 p-3"
+                                            style="background: linear-gradient(to top, black, transparent);">
+                                            <h5 class="fw-bold mb-0">Alan Walker</h5>
+                                            <small class="text-accent">EDM</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controls -->
+                <div class="text-center mt-4">
+                    <a href="artists.html" class="btn btn-outline-light px-4 rounded-pill">View All Artists</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start">
+        <div class="container text-center">
+            <div class="mb-4">
+                <a href="#" class="text-white me-4"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white me-4"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-white me-4"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-youtube fs-4"></i></a>
+            </div>
+            <p class="text-muted mb-0">
+                &copy; 2026 MusicWorld.com. All Rights Reserved. <br>
+                Educational Use Only. No commercial rights intended.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
